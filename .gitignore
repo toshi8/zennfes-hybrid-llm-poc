@@ -1,0 +1,23 @@
+# Python / Tooling
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.env
+.DS_Store
+
+# Runtime logs (may contain live screen observations)
+logs/
+
+# Local article drafts & preview artifacts (published separately via Zenn Web Editor)
+.archify/
+articles/
+docs/
+images/
+build_preview_html.py
+reports/article_preview.html
+
+# Node (if Zenn CLI is used locally)
+node_modules/
+package-lock.json
